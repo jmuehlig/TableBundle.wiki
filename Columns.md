@@ -21,3 +21,24 @@
 * `int` **decimals**: Number of shown decimals. Example: `decimals => 0` for hiding decimals. Default: `2`.
 * `string` **decimal_point**: Decimal point. Example: `decimal_point => ','`. Default: `.`.
 * `string` **thousands_sep**: Thousands separator. Example: `thousands_sep => '.'`. Default: `,`.
+
+## boolean Column
+### Options
+
+## date Column
+### Options
+
+## content Column
+### Options
+
+## entity Column
+### Options
+
+## array Column
+### Options
+
+## url Column
+### Options
+
+## counter Column
+### Options
