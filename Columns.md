@@ -32,6 +32,7 @@
 
 ## content Column
 ### Options
+* `ContnentGrabberInterface|callback` **content_grabber**: An anonymous function or isntance of the ContentGrabberInterface, which will create the content for this column. Example: `'content_grabber' => function(Row $row, ColumnInterface $column) { return '#' . $row->getCount(); }`. Default: `null`.
 
 ## entity Column
 ### Options
