@@ -48,7 +48,7 @@
 ## url Column
 ### Options
 * `string` **url**: A static link. Example: `'url' => 'https://symfony.com/'`. Default: `null`.
-* `string` **route_name**: Name of a route, you would link to. Example: `'route_name' => 'user_detail'`. Default: `null`.
+* `string` **route_name**: Name of a route, you would link to. Only valid, if `url` is null. Example: `'route_name' => 'user_detail'`. Default: `null`.
 * `array` **route_params**: Parameters of the route. The key of an array item is the name of the parameter. The value of an array item is the name of the property, which will be passed to the route. The property must be a property of the row entity.  Example: `'route_params' => array('user_id' => 'id')`. Default: `array()`.
 * `string` **text**: Text of the link. Example: `'text' => 'User detauls'`. Default: `''`.
 * `array` **link_attr**: Attributes of the link. Example: `'link_attr' => array('class' => 'btn btn-default')`. Default: `array()`.
