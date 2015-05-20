@@ -36,12 +36,23 @@
 
 ## entity Column
 ### Options
+* `string` **empty_value**: Text that will be shown, if the value of the column is empty. Example: `'empty_value' => 'nothing here'`. Default: `null`.
+* `string|array` **property**: Property of the entity, which will be displayed. You can even give an array with properties, that should be displayed. If no property is given, the entity will be casted as string (php will call the `__toString()` method). Example: `'property' => array('forname', 'surname')`. Default: `null`.
+* `string` **glue**: Delimiter between properties, if `property` is an array. Example: `'glue' => ' '`. Default: `, `. See the [implode](http://php.net/manual/de/function.implode.php) function of php.
 
 ## array Column
 ### Options
+* `string` **empty_value**: Text that will be shown, if the value of the column is empty. Example: `'empty_value' => 'nothing here'`. Default: `null`.
+* `string` **glue**: Delimiter between array items. Example: `'glue' => ' '`. Default: `, `. See the [implode](http://php.net/manual/de/function.implode.php) function of php.
 
 ## url Column
 ### Options
+* `string` **url**: A static link. Example: `'url' => 'https://symfony.com/'`. Default: `null`.
+* `string` **route_name**: Name of a route, you would link to. Example: `'route_name' => 'user_detail'`. Default: `null`.
+* `array` **route_params**: Parameters of the route. The key of an array item is the name of the parameter. The value of an array item is the name of the property, which will be passed to the route. The property must be a property of the row entity.  Example: `'route_params' => array('user_id' => 'id')`. Default: `array()`.
+* `string` **text**: Text of the link. Example: `'text' => 'User detauls'`. Default: `''`.
+* `array` **link_attr**: Attributes of the link. Example: `'link_attr' => array('class' => 'btn btn-default')`. Default: `array()`.
 
 ## counter Column
 ### Options
+The counter Column has no specific options.
