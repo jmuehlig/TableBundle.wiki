@@ -22,9 +22,13 @@
 
 ## boolean Column
 ### Options
+* `string` **true**: Value, that would be shown, if the column is `true`. Example: `true => 'Yes!'`. Default: `<input type="checkbox" checked="checked" disabled="disabled" />`.
+* `string` **false**: Value, that would be shown, if the column is NOT `true`. Example: `false => 'No!'`. Default: `<input type="checkbox" disabled="disabled" />`.
 
 ## date Column
 ### Options
+* `string` **empty_value**: Text that will be shown, if the value of the column is empty. Example: `empty_value => 'nothing here'. Default: `null`.
+* `string` **format**: Format of the date(time). Example: `format => 'Y-m-d'`. Default: `d.m.Y H:i`. See [php date manual](http://php.net/manual/en/function.date.php) for more information.
 
 ## content Column
 ### Options
